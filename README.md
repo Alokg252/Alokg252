@@ -2,7 +2,7 @@
 - 👋 Hi, I’m Alok Gupta
 - 👀 Interested in interdisciplinary exploration
 - 🌱 I’m in my transformative journey
-- 🔭 Working on WebDev skills
+- 🔭 Working on Skills
 - 💞️ I would love to collaborate
 - 📫 alokg252@gmail.com
 
